@@ -1,0 +1,11 @@
+CREATE TABLE citas (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    documentoIdentidad VARCHAR(50) NOT NULL UNIQUE,
+    cargo VARCHAR(100) NOT NULL,
+    numeroContacto VARCHAR(15) NOT NULL,
+    nombreEmpresa VARCHAR(100) NOT NULL,
+    nit VARCHAR(50) NOT NULL,
+    fechaCita DATETIME NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

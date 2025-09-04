@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fondo principal -->
+  <rect width="1600" height="1200" fill="#eaf6f6"/>
+
+  <!-- Header con logo -->
+  <rect x="0" y="0" width="1600" height="120" fill="#0077b6"/>
+  <rect x="60" y="30" width="60" height="60" rx="10" fill="#43b581"/>
+  <text x="140" y="75" font-size="48" fill="#fff" font-family="Arial" font-weight="bold">Sistema de Agendamiento RUP</text>
+  <text x="60" y="110" font-size="16" fill="#fff" font-family="Arial">(Reemplaza el logo por el tuyo)</text>
+
+  <!-- Formulario de agendamiento -->
+  <rect x="100" y="180" width="600" height="700" rx="30" fill="#fff" stroke="#0077b6" stroke-width="3"/>
+  <text x="180" y="240" font-size="32" fill="#0077b6" font-family="Arial" font-weight="bold">Agendar Cita</text>
+  <text x="180" y="280" font-size="18" fill="#43b581" font-family="Arial">Completa los datos para reservar tu cita</text>
+
+  <!-- Campos del formulario -->
+  <g font-family="Arial" font-size="20" fill="#222">
+    <text x="180" y="340">Nombre</text>
+    <rect x="180" y="350" width="400" height="40" rx="8" fill="#eaf6f6" stroke="#0077b6" stroke-width="2"/>
+    <text x="180" y="410">Documento Identidad</text>
+    <rect x="180" y="420" width="400" height="40" rx="8" fill="#eaf6f6" stroke="#0077b6" stroke-width="2"/>
+    <text x="180" y="480">Cargo</text>
+    <rect x="180" y="490" width="400" height="40" rx="8" fill="#eaf6f6" stroke="#0077b6" stroke-width="2"/>
+    <text x="180" y="550">Contacto</text>
+    <rect x="180" y="560" width="400" height="40" rx="8" fill="#eaf6f6" stroke="#0077b6" stroke-width="2"/>
+    <text x="180" y="620">Nombre Empresa</text>
+    <rect x="180" y="630" width="400" height="40" rx="8" fill="#eaf6f6" stroke="#0077b6" stroke-width="2"/>
+    <text x="180" y="690">NIT</text>
+    <rect x="180" y="700" width="400" height="40" rx="8" fill="#eaf6f6" stroke="#0077b6" stroke-width="2"/>
+    <text x="180" y="760">Fecha de la cita</text>
+    <rect x="180" y="770" width="190" height="40" rx="8" fill="#eaf6f6" stroke="#43b581" stroke-width="2"/>
+    <text x="400" y="760">Hora de la cita</text>
+    <rect x="400" y="770" width="180" height="40" rx="8" fill="#eaf6f6" stroke="#43b581" stroke-width="2"/>
+  </g>
+  <!-- Botón Agendar -->
+  <rect x="180" y="850" width="400" height="50" rx="12" fill="#43b581"/>
+  <text x="330" y="885" font-size="24" fill="#fff" font-family="Arial" font-weight="bold">Agendar</text>
+
+  <!-- Confirmación -->
+  <rect x="850" y="180" width="600" height="200" rx="30" fill="#fff" stroke="#43b581" stroke-width="3"/>
+  <text x="950" y="240" font-size="32" fill="#43b581" font-family="Arial" font-weight="bold">¡Cita Agendada!</text>
+  <text x="950" y="290" font-size="20" fill="#0077b6" font-family="Arial">Recibirás la confirmación por correo o WhatsApp</text>
+
+  <!-- Panel de administración -->
+  <rect x="850" y="420" width="600" height="460" rx="30" fill="#fff" stroke="#0077b6" stroke-width="3"/>
+  <text x="950" y="470" font-size="32" fill="#0077b6" font-family="Arial" font-weight="bold">Panel de Administración</text>
+  <rect x="900" y="520" width="500" height="300" rx="12" fill="#eaf6f6" stroke="#43b581" stroke-width="2"/>
+  <text x="920" y="550" font-size="20" fill="#222" font-family="Arial">Listado de citas agendadas</text>
+  <rect x="900" y="840" width="240" height="50" rx="12" fill="#43b581"/>
+  <text x="940" y="875" font-size="22" fill="#fff" font-family="Arial" font-weight="bold">Exportar a Excel</text>
+
+  <!-- Footer -->
+  <rect x="0" y="1150" width="1600" height="50" fill="#0077b6"/>
+  <text x="60" y="1180" font-size="18" fill="#fff" font-family="Arial">© 2025 JeimyPinto - Sistema Agendamiento RUP</text>
+</svg>

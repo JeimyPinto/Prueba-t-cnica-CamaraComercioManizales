@@ -1,5 +1,5 @@
 <?php
-require_once 'src/config/database.php';
+// require_once 'src/config/database.php';
 require_once './src/controllers/CitaController.php';
 
 $citaController = new CitaController();
